@@ -1,0 +1,1186 @@
+{
+  "meta": {
+    "title": "Study Command Center",
+    "language": "vi-VN",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "dateRange": {
+      "start": "2026-12-12",
+      "end": "2026-12-31"
+    },
+    "defaultSelectedDate": "2026-12-14",
+    "googleCalendarIntegration": false
+  },
+  "exams": [
+    {
+      "id": "exam-qttc1",
+      "date": "2026-12-18",
+      "start": "15:45",
+      "name": "Quản trị tài chính 1",
+      "shortName": "QTTC1",
+      "format": "Trắc nghiệm",
+      "formatConfirmed": true,
+      "estimatedDurationMinutes": 90,
+      "durationConfirmed": false,
+      "room": null
+    },
+    {
+      "id": "exam-vhkd",
+      "date": "2026-12-25",
+      "start": "09:30",
+      "name": "Văn hóa kinh doanh",
+      "shortName": "VHKD",
+      "format": null,
+      "formatConfirmed": false,
+      "estimatedDurationMinutes": 90,
+      "durationConfirmed": false,
+      "room": null
+    },
+    {
+      "id": "exam-qtdv",
+      "date": "2026-12-25",
+      "start": "13:00",
+      "name": "Quản trị dịch vụ",
+      "shortName": "QTDV",
+      "format": null,
+      "formatConfirmed": false,
+      "estimatedDurationMinutes": 90,
+      "durationConfirmed": false,
+      "room": null
+    },
+    {
+      "id": "exam-tthcm",
+      "date": "2026-12-30",
+      "start": "13:00",
+      "name": "Tư tưởng Hồ Chí Minh",
+      "shortName": "TTHCM",
+      "format": null,
+      "formatConfirmed": false,
+      "estimatedDurationMinutes": 90,
+      "durationConfirmed": false,
+      "room": null
+    },
+    {
+      "id": "exam-qtth1",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "name": "Quản trị thương hiệu 1",
+      "shortName": "QTTH1",
+      "format": null,
+      "formatConfirmed": false,
+      "estimatedDurationMinutes": 90,
+      "durationConfirmed": false,
+      "room": null
+    }
+  ],
+  "deadlines": [
+    {
+      "id": "deadline-qtsx",
+      "date": "2026-12-18",
+      "time": "09:00",
+      "title": "Nộp bài tập lớn Quản trị sản xuất",
+      "shortName": "QTSX",
+      "submissionMode": "Trực tiếp tại trường",
+      "workMode": "Làm trên máy tính, in ra để nộp",
+      "leaveHome": "07:30",
+      "distanceKm": {
+        "min": 17,
+        "max": 20
+      },
+      "travelMinutes": 75
+    }
+  ],
+  "qtsxMilestones": [
+    {
+      "id": "qtsx-12",
+      "date": "2026-12-12",
+      "title": "Lập dàn ý, bắt đầu viết"
+    },
+    {
+      "id": "qtsx-13-14",
+      "date": "2026-12-14",
+      "title": "Viết nội dung chính"
+    },
+    {
+      "id": "qtsx-15",
+      "date": "2026-12-15",
+      "title": "Hoàn thành bản nháp"
+    },
+    {
+      "id": "qtsx-16",
+      "date": "2026-12-16",
+      "title": "Chỉnh sửa, định dạng Word, chuẩn bị bản in"
+    },
+    {
+      "id": "qtsx-17",
+      "date": "2026-12-17",
+      "title": "In bài, kiểm tra giấy tờ, đóng quyển theo yêu cầu"
+    },
+    {
+      "id": "qtsx-18",
+      "date": "2026-12-18",
+      "title": "Nộp trực tiếp tại trường lúc 09:00"
+    }
+  ],
+  "studyPlan": [
+    {
+      "date": "2026-12-12",
+      "items": [
+        {
+          "id": "2026-12-12-morning-1",
+          "period": "morning",
+          "start": "10:45",
+          "end": "11:45",
+          "title": "QTSX: lập dàn ý",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-12-afternoon-2",
+          "period": "afternoon",
+          "start": "13:30",
+          "end": "17:00",
+          "title": "QTSX: viết nội dung",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-12-evening-3",
+          "period": "evening",
+          "start": "20:00",
+          "end": "21:30",
+          "title": "QTTC1: tổng hợp ký hiệu và công thức",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "items": [
+        {
+          "id": "2026-12-13-morning-1",
+          "period": "morning",
+          "start": "08:30",
+          "end": "11:45",
+          "title": "QTSX: viết bài",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-13-afternoon-2",
+          "period": "afternoon",
+          "start": "13:30",
+          "end": "17:00",
+          "title": "QTSX: viết bài",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-13-evening-3",
+          "period": "evening",
+          "start": "20:00",
+          "end": "21:30",
+          "title": "QTTC1: giá trị thời gian của tiền",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "items": [
+        {
+          "id": "2026-12-14-morning-1",
+          "period": "morning",
+          "start": "08:30",
+          "end": "11:45",
+          "title": "QTSX: viết bài",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-14-afternoon-2",
+          "period": "afternoon",
+          "start": "13:30",
+          "end": "17:00",
+          "title": "QTTC1: phân tích tài chính",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-14-evening-3",
+          "period": "evening",
+          "start": "20:00",
+          "end": "21:30",
+          "title": "QTTC1: luyện trắc nghiệm",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "items": [
+        {
+          "id": "2026-12-15-morning-1",
+          "period": "morning",
+          "start": "08:30",
+          "end": "11:45",
+          "title": "QTSX: hoàn thiện bản nháp",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-15-afternoon-2",
+          "period": "afternoon",
+          "start": "13:30",
+          "end": "17:00",
+          "title": "QTTC1: quản trị vốn lưu động",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-15-evening-3",
+          "period": "evening",
+          "start": "20:00",
+          "end": "21:30",
+          "title": "QTTC1: luyện bài tập",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "items": [
+        {
+          "id": "2026-12-16-morning-1",
+          "period": "morning",
+          "start": "08:30",
+          "end": "11:45",
+          "title": "QTSX: rà soát, hoàn thiện và chuẩn bị bản nộp",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-16-afternoon-2",
+          "period": "afternoon",
+          "start": "13:30",
+          "end": "17:00",
+          "title": "QTTC1: các chương còn lại",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-16-evening-3",
+          "period": "evening",
+          "start": "20:00",
+          "end": "21:30",
+          "title": "QTTC1: luyện đề",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "id": "2026-12-17-morning-1",
+          "period": "morning",
+          "start": "08:30",
+          "end": "11:45",
+          "title": "QTTC1: làm đề tổng hợp",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-17-afternoon-2",
+          "period": "afternoon",
+          "start": "13:30",
+          "end": "17:00",
+          "title": "QTTC1: chữa đề, ôn phần yếu",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-17-evening-3",
+          "period": "evening",
+          "start": "20:00",
+          "end": "22:15",
+          "title": "QTTC1: ghi nhớ công thức; chuẩn bị/in QTSX",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "items": [
+        {
+          "id": "2026-12-18-morning-1",
+          "period": "morning",
+          "start": "09:30",
+          "end": "11:30",
+          "title": "QTTC1: công thức và câu sai (ôn tại trường)",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-18-afternoon-2",
+          "period": "afternoon",
+          "start": "13:30",
+          "end": "14:30",
+          "title": "QTTC1: ôn nhẹ tại trường",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "items": [
+        {
+          "id": "2026-12-19-morning-1",
+          "period": "morning",
+          "start": "08:30",
+          "end": "11:45",
+          "title": "VHKD: 1/3 đề cương",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-19-afternoon-2",
+          "period": "afternoon",
+          "start": "13:30",
+          "end": "17:00",
+          "title": "QTDV: 1/3 đề cương",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-19-evening-3",
+          "period": "evening",
+          "start": "20:00",
+          "end": "21:30",
+          "title": "Ôn lại VHKD và QTDV",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "items": [
+        {
+          "id": "2026-12-20-morning-1",
+          "period": "morning",
+          "start": "08:30",
+          "end": "11:45",
+          "title": "VHKD: 1/3 tiếp theo",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-20-afternoon-2",
+          "period": "afternoon",
+          "start": "13:30",
+          "end": "17:00",
+          "title": "QTDV: 1/3 tiếp theo",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-20-evening-3",
+          "period": "evening",
+          "start": "20:00",
+          "end": "21:30",
+          "title": "Tự kiểm tra VHKD và QTDV",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "items": [
+        {
+          "id": "2026-12-21-morning-1",
+          "period": "morning",
+          "start": "08:30",
+          "end": "11:45",
+          "title": "VHKD: phần còn lại",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-21-afternoon-2",
+          "period": "afternoon",
+          "start": "13:30",
+          "end": "17:00",
+          "title": "QTDV: phần còn lại",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-21-evening-3",
+          "period": "evening",
+          "start": "20:00",
+          "end": "21:30",
+          "title": "Tổng hợp kiến thức VHKD và QTDV",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "items": [
+        {
+          "id": "2026-12-22-morning-1",
+          "period": "morning",
+          "start": "08:30",
+          "end": "11:45",
+          "title": "VHKD: ôn lượt 2",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-22-afternoon-2",
+          "period": "afternoon",
+          "start": "13:30",
+          "end": "17:00",
+          "title": "QTDV: ôn lượt 2",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-22-evening-3",
+          "period": "evening",
+          "start": "20:00",
+          "end": "21:30",
+          "title": "TTHCM: đọc trước",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "items": [
+        {
+          "id": "2026-12-23-morning-1",
+          "period": "morning",
+          "start": "08:30",
+          "end": "11:45",
+          "title": "VHKD: câu hỏi vận dụng",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-23-afternoon-2",
+          "period": "afternoon",
+          "start": "13:30",
+          "end": "17:00",
+          "title": "QTDV: câu hỏi vận dụng",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-23-evening-3",
+          "period": "evening",
+          "start": "20:00",
+          "end": "21:30",
+          "title": "QTTH1: đọc trước",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "items": [
+        {
+          "id": "2026-12-24-morning-1",
+          "period": "morning",
+          "start": "08:30",
+          "end": "11:45",
+          "title": "VHKD: tổng ôn",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-24-afternoon-2",
+          "period": "afternoon",
+          "start": "13:30",
+          "end": "17:00",
+          "title": "QTDV: tổng ôn",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-24-evening-3",
+          "period": "evening",
+          "start": "20:00",
+          "end": "21:00",
+          "title": "Ôn nhẹ VHKD và QTDV, ngủ sớm",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "id": "2026-12-25-morning-1",
+          "period": "morning",
+          "start": "07:30",
+          "end": "08:15",
+          "title": "VHKD: ôn nhanh",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-25-midday-2",
+          "period": "midday",
+          "start": "11:00",
+          "end": "11:45",
+          "title": "QTDV: ôn nhanh giữa hai môn",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "items": [
+        {
+          "id": "2026-12-26-morning-1",
+          "period": "morning",
+          "start": "08:30",
+          "end": "11:45",
+          "title": "TTHCM: nửa đầu đề cương",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-26-afternoon-2",
+          "period": "afternoon",
+          "start": "13:30",
+          "end": "17:00",
+          "title": "QTTH1: 1/3 đề cương",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-26-evening-3",
+          "period": "evening",
+          "start": "20:00",
+          "end": "21:30",
+          "title": "Ôn TTHCM",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "items": [
+        {
+          "id": "2026-12-27-morning-1",
+          "period": "morning",
+          "start": "08:30",
+          "end": "11:45",
+          "title": "TTHCM: nửa sau đề cương",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-27-afternoon-2",
+          "period": "afternoon",
+          "start": "13:30",
+          "end": "17:00",
+          "title": "QTTH1: 1/3 tiếp theo",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-27-evening-3",
+          "period": "evening",
+          "start": "20:00",
+          "end": "21:30",
+          "title": "Ôn QTTH1",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "id": "2026-12-28-morning-1",
+          "period": "morning",
+          "start": "08:30",
+          "end": "11:45",
+          "title": "TTHCM: ôn lượt 2",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-28-afternoon-2",
+          "period": "afternoon",
+          "start": "13:30",
+          "end": "17:00",
+          "title": "QTTH1: phần còn lại",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-28-evening-3",
+          "period": "evening",
+          "start": "20:00",
+          "end": "21:30",
+          "title": "Tự kiểm tra TTHCM và QTTH1",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "items": [
+        {
+          "id": "2026-12-29-morning-1",
+          "period": "morning",
+          "start": "08:30",
+          "end": "11:45",
+          "title": "TTHCM: tổng ôn",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-29-afternoon-2",
+          "period": "afternoon",
+          "start": "13:30",
+          "end": "17:00",
+          "title": "QTTH1: tổng ôn",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-29-evening-3",
+          "period": "evening",
+          "start": "20:00",
+          "end": "21:30",
+          "title": "Ôn nhẹ TTHCM",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "items": [
+        {
+          "id": "2026-12-30-morning-1",
+          "period": "morning",
+          "start": "08:30",
+          "end": "10:45",
+          "title": "TTHCM: tổng ôn",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-30-afternoon-2",
+          "period": "afternoon",
+          "start": "15:30",
+          "end": "17:00",
+          "title": "QTTH1: tổng ôn sau khi thi",
+          "status": "todo"
+        },
+        {
+          "id": "2026-12-30-evening-3",
+          "period": "evening",
+          "start": "20:00",
+          "end": "21:30",
+          "title": "QTTH1: tổng ôn, luyện câu hỏi",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "items": [
+        {
+          "id": "2026-12-31-morning-1",
+          "period": "morning",
+          "start": "08:30",
+          "end": "10:45",
+          "title": "QTTH1: ôn nhanh",
+          "status": "todo"
+        }
+      ]
+    }
+  ],
+  "dailyRoutine": [
+    {
+      "id": "routine-1",
+      "start": "08:00",
+      "end": "08:30",
+      "title": "Thức dậy, vệ sinh cá nhân và ăn sáng",
+      "category": "routine"
+    },
+    {
+      "id": "routine-2",
+      "start": "10:00",
+      "end": "10:15",
+      "title": "Nghỉ giải lao",
+      "category": "break"
+    },
+    {
+      "id": "routine-3",
+      "start": "11:45",
+      "end": "12:00",
+      "title": "Nghỉ ngơi",
+      "category": "break"
+    },
+    {
+      "id": "routine-4",
+      "start": "12:00",
+      "end": "12:30",
+      "title": "Ăn trưa",
+      "category": "meal"
+    },
+    {
+      "id": "routine-5",
+      "start": "12:30",
+      "end": "13:30",
+      "title": "Ngủ trưa",
+      "category": "rest"
+    },
+    {
+      "id": "routine-6",
+      "start": "15:00",
+      "end": "15:30",
+      "title": "Nghỉ giải lao, ăn nhẹ",
+      "category": "break"
+    },
+    {
+      "id": "routine-7",
+      "start": "17:00",
+      "end": "17:30",
+      "title": "Thư giãn",
+      "category": "rest"
+    },
+    {
+      "id": "routine-8",
+      "start": "17:30",
+      "end": "18:00",
+      "title": "Tập thể dục tại nhà",
+      "category": "exercise"
+    },
+    {
+      "id": "routine-9",
+      "start": "18:00",
+      "end": "18:15",
+      "title": "Giãn cơ và nghỉ ngơi",
+      "category": "exercise"
+    },
+    {
+      "id": "routine-10",
+      "start": "18:15",
+      "end": "18:35",
+      "title": "Tắm cá nhân",
+      "category": "routine"
+    },
+    {
+      "id": "routine-11",
+      "start": "18:35",
+      "end": "18:45",
+      "title": "Skincare",
+      "category": "skincare"
+    },
+    {
+      "id": "routine-12",
+      "start": "18:45",
+      "end": "19:00",
+      "title": "Tắm cho cô",
+      "category": "routine",
+      "clarification": "Tắm cho cô, không phải tắm cá nhân."
+    },
+    {
+      "id": "routine-13",
+      "start": "19:00",
+      "end": "20:00",
+      "title": "Ăn tối và nghỉ ngơi",
+      "category": "meal"
+    },
+    {
+      "id": "routine-14",
+      "start": "21:30",
+      "end": "23:15",
+      "title": "Giải trí, chơi game, thư giãn",
+      "category": "leisure"
+    },
+    {
+      "id": "routine-15",
+      "start": "23:15",
+      "end": "23:30",
+      "title": "Vệ sinh cá nhân trước khi ngủ",
+      "category": "routine"
+    },
+    {
+      "id": "routine-16",
+      "start": "23:30",
+      "end": "08:00",
+      "title": "Đi ngủ",
+      "category": "sleep",
+      "crossesMidnight": true
+    }
+  ],
+  "specialDays": {
+    "2026-12-18": [
+      {
+        "id": "2026-12-18-special-1",
+        "start": "07:00",
+        "end": "07:30",
+        "title": "Thức dậy, vệ sinh và ăn sáng",
+        "category": "routine"
+      },
+      {
+        "id": "2026-12-18-special-2",
+        "start": "07:30",
+        "end": "08:45",
+        "title": "Xuất phát đi trường – nộp bài QTSX",
+        "category": "travel"
+      },
+      {
+        "id": "2026-12-18-special-3",
+        "start": "08:45",
+        "end": "09:00",
+        "title": "Chuẩn bị nộp bài",
+        "category": "buffer"
+      },
+      {
+        "id": "2026-12-18-special-4",
+        "start": "09:00",
+        "end": "09:15",
+        "title": "Nộp trực tiếp bài tập lớn QTSX",
+        "category": "deadline"
+      },
+      {
+        "id": "2026-12-18-special-5",
+        "start": "09:30",
+        "end": "11:30",
+        "title": "Ôn QTTC1 tại trường",
+        "category": "study"
+      },
+      {
+        "id": "2026-12-18-special-6",
+        "start": "12:00",
+        "end": "12:30",
+        "title": "Ăn trưa gần trường",
+        "category": "meal"
+      },
+      {
+        "id": "2026-12-18-special-7",
+        "start": "12:30",
+        "end": "13:30",
+        "title": "Nghỉ trưa gần trường",
+        "category": "rest"
+      },
+      {
+        "id": "2026-12-18-special-8",
+        "start": "13:30",
+        "end": "14:30",
+        "title": "Ôn nhẹ QTTC1 tại trường",
+        "category": "study"
+      },
+      {
+        "id": "2026-12-18-special-9",
+        "start": "14:30",
+        "end": "15:45",
+        "title": "Nghỉ, chuẩn bị vào phòng thi QTTC1",
+        "category": "buffer"
+      },
+      {
+        "id": "2026-12-18-special-10",
+        "start": "15:45",
+        "end": "17:15",
+        "title": "Thi QTTC1 – giờ kết thúc dự kiến",
+        "category": "exam",
+        "isEstimate": true
+      },
+      {
+        "id": "2026-12-18-special-11",
+        "start": "17:15",
+        "end": "18:30",
+        "title": "Dự kiến di chuyển về nhà",
+        "category": "travel",
+        "isEstimate": true
+      },
+      {
+        "id": "2026-12-18-special-12",
+        "start": "18:45",
+        "end": "19:00",
+        "title": "Tắm cho cô",
+        "category": "routine"
+      },
+      {
+        "id": "2026-12-18-special-13",
+        "start": "19:00",
+        "end": "20:00",
+        "title": "Ăn tối",
+        "category": "meal"
+      },
+      {
+        "id": "2026-12-18-special-14",
+        "start": "20:00",
+        "end": "20:20",
+        "title": "Tắm cá nhân",
+        "category": "routine"
+      },
+      {
+        "id": "2026-12-18-special-15",
+        "start": "20:20",
+        "end": "20:30",
+        "title": "Skincare",
+        "category": "skincare"
+      },
+      {
+        "id": "2026-12-18-special-16",
+        "start": "20:30",
+        "end": "23:15",
+        "title": "Nghỉ ngơi, giải trí",
+        "category": "leisure"
+      }
+    ],
+    "2026-12-25": [
+      {
+        "id": "2026-12-25-special-1",
+        "start": "07:00",
+        "end": "07:30",
+        "title": "Thức dậy, vệ sinh và ăn sáng",
+        "category": "routine"
+      },
+      {
+        "id": "2026-12-25-special-2",
+        "start": "07:30",
+        "end": "08:15",
+        "title": "Ôn nhanh VHKD",
+        "category": "study"
+      },
+      {
+        "id": "2026-12-25-special-3",
+        "start": "08:15",
+        "end": "09:30",
+        "title": "Xuất phát đi trường",
+        "category": "travel"
+      },
+      {
+        "id": "2026-12-25-special-4",
+        "start": "09:30",
+        "end": "11:00",
+        "title": "Thi VHKD – giờ kết thúc dự kiến",
+        "category": "exam",
+        "isEstimate": true
+      },
+      {
+        "id": "2026-12-25-special-5",
+        "start": "11:00",
+        "end": "11:45",
+        "title": "Ôn nhanh QTDV giữa hai môn",
+        "category": "study"
+      },
+      {
+        "id": "2026-12-25-special-6",
+        "start": "12:00",
+        "end": "12:30",
+        "title": "Ăn trưa gần trường",
+        "category": "meal"
+      },
+      {
+        "id": "2026-12-25-special-7",
+        "start": "12:30",
+        "end": "13:00",
+        "title": "Chuẩn bị vào phòng thi",
+        "category": "buffer"
+      },
+      {
+        "id": "2026-12-25-special-8",
+        "start": "13:00",
+        "end": "14:30",
+        "title": "Thi QTDV – giờ kết thúc dự kiến",
+        "category": "exam",
+        "isEstimate": true
+      }
+    ],
+    "2026-12-30": [
+      {
+        "id": "2026-12-30-special-1",
+        "start": "08:00",
+        "end": "08:30",
+        "title": "Thức dậy, vệ sinh và ăn sáng",
+        "category": "routine"
+      },
+      {
+        "id": "2026-12-30-special-2",
+        "start": "08:30",
+        "end": "10:45",
+        "title": "Ôn TTHCM",
+        "category": "study"
+      },
+      {
+        "id": "2026-12-30-special-3",
+        "start": "10:45",
+        "end": "12:00",
+        "title": "Xuất phát đi trường",
+        "category": "travel"
+      },
+      {
+        "id": "2026-12-30-special-4",
+        "start": "12:00",
+        "end": "12:30",
+        "title": "Ăn trưa gần trường",
+        "category": "meal"
+      },
+      {
+        "id": "2026-12-30-special-5",
+        "start": "12:30",
+        "end": "13:00",
+        "title": "Chuẩn bị vào phòng thi",
+        "category": "buffer"
+      },
+      {
+        "id": "2026-12-30-special-6",
+        "start": "13:00",
+        "end": "14:30",
+        "title": "Thi TTHCM – giờ kết thúc dự kiến",
+        "category": "exam",
+        "isEstimate": true
+      },
+      {
+        "id": "2026-12-30-special-7",
+        "start": "15:30",
+        "end": "17:00",
+        "title": "Ôn QTTH1 sau khi thi",
+        "category": "study"
+      },
+      {
+        "id": "2026-12-30-special-8",
+        "start": "20:00",
+        "end": "21:30",
+        "title": "Tổng ôn QTTH1, luyện câu hỏi",
+        "category": "study"
+      }
+    ],
+    "2026-12-31": [
+      {
+        "id": "2026-12-31-special-1",
+        "start": "08:00",
+        "end": "08:30",
+        "title": "Thức dậy, vệ sinh và ăn sáng",
+        "category": "routine"
+      },
+      {
+        "id": "2026-12-31-special-2",
+        "start": "08:30",
+        "end": "10:45",
+        "title": "Ôn QTTH1",
+        "category": "study"
+      },
+      {
+        "id": "2026-12-31-special-3",
+        "start": "10:45",
+        "end": "12:00",
+        "title": "Xuất phát đi trường",
+        "category": "travel"
+      },
+      {
+        "id": "2026-12-31-special-4",
+        "start": "12:00",
+        "end": "12:30",
+        "title": "Ăn trưa gần trường",
+        "category": "meal"
+      },
+      {
+        "id": "2026-12-31-special-5",
+        "start": "12:30",
+        "end": "13:00",
+        "title": "Chuẩn bị vào phòng thi",
+        "category": "buffer"
+      },
+      {
+        "id": "2026-12-31-special-6",
+        "start": "13:00",
+        "end": "14:30",
+        "title": "Thi QTTH1 – giờ kết thúc dự kiến",
+        "category": "exam",
+        "isEstimate": true
+      },
+      {
+        "id": "2026-12-31-special-7",
+        "start": "18:35",
+        "end": "18:45",
+        "title": "BHA + dưỡng ẩm",
+        "category": "skincare"
+      }
+    ]
+  },
+  "exercise": {
+    "time": {
+      "start": "17:30",
+      "end": "18:15"
+    },
+    "mainWorkout": "17:30–18:00",
+    "stretch": "18:00–18:15",
+    "weeklyPlan": [
+      {
+        "weekday": "Monday",
+        "activity": "Cardio nhẹ toàn thân"
+      },
+      {
+        "weekday": "Tuesday",
+        "activity": "Bụng và core"
+      },
+      {
+        "weekday": "Wednesday",
+        "activity": "Đi bộ hoặc nhảy theo nhạc"
+      },
+      {
+        "weekday": "Thursday",
+        "activity": "Mông và đùi"
+      },
+      {
+        "weekday": "Friday",
+        "activity": "Cardio nhẹ toàn thân"
+      },
+      {
+        "weekday": "Saturday",
+        "activity": "Tập toàn thân"
+      },
+      {
+        "weekday": "Sunday",
+        "activity": "Nghỉ hoặc giãn cơ nhẹ"
+      }
+    ],
+    "beginner": true,
+    "noEquipment": true,
+    "pilates": false,
+    "skipDates": [
+      "2026-12-18",
+      "2026-12-25",
+      "2026-12-30",
+      "2026-12-31"
+    ]
+  },
+  "bha": {
+    "time": {
+      "start": "18:35",
+      "end": "18:45"
+    },
+    "weekdays": [
+      "Monday",
+      "Thursday"
+    ],
+    "dates": [
+      "2026-12-14",
+      "2026-12-17",
+      "2026-12-21",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-31"
+    ],
+    "steps": [
+      "Rửa mặt",
+      "Để da khô",
+      "Dùng BHA theo hướng dẫn sản phẩm",
+      "Dưỡng ẩm"
+    ]
+  },
+  "travel": {
+    "distanceKm": {
+      "min": 17,
+      "max": 20
+    },
+    "usualLeadTimeMinutes": 75,
+    "departures": [
+      {
+        "date": "2026-12-18",
+        "time": "07:30",
+        "purpose": "Nộp QTSX lúc 09:00"
+      },
+      {
+        "date": "2026-12-25",
+        "time": "08:15",
+        "purpose": "Thi VHKD 09:30; ở lại trường thi QTDV 13:00"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "10:45",
+        "purpose": "Thi TTHCM 13:00; ăn trưa gần trường lúc 12:00"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "10:45",
+        "purpose": "Thi QTTH1 13:00; ăn trưa gần trường lúc 12:00"
+      }
+    ]
+  },
+  "unknowns": [
+    "Thời lượng 90 phút mỗi bài thi chỉ là ước tính, chưa xác nhận.",
+    "Hình thức thi VHKD, QTDV, TTHCM, QTTH1 chưa xác nhận.",
+    "Phòng thi chưa được cung cấp.",
+    "Không tự đánh dấu các lịch quá khứ là hoàn thành.",
+    "Giờ về nhà sau các buổi thi chưa xác nhận."
+  ]
+}

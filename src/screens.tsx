@@ -177,6 +177,7 @@ export function SettingsScreen({ state, onTheme, onRestore, onImport, onExport }
         <li>{Object.values(preview.data.marks).filter(mark => mark === 'completed').length} mục đã hoàn thành</li>
         <li>{Object.values(preview.data.marks).filter(mark => mark === 'skipped').length} mục đã bỏ qua</li>
         <li>{preview.data.customTasks.length} việc cá nhân · {Object.keys(preview.data.notes).length} ghi chú</li>
+        {preview.data.planetDaily && <li>Có tiến độ checklist Petit Planet</li>}
         <li>{Object.keys(preview.data.edits).length} chỉnh sửa lịch · Giao diện {preview.data.theme === 'light' ? 'sáng' : 'tối'}</li>
       </ul>
       <p>Bản sao lưu sẽ thay thế dữ liệu hiện có trên trình duyệt này.</p>

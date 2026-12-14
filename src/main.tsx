@@ -7,6 +7,9 @@ import { applyUserState, clampDate, days, eventsFor, seed, type Mark, type UserS
 import { backupName, ChecklistScreen, ExamsScreen, HabitsScreen, ItemDialog, SettingsScreen, type DetailValues } from './screens'
 import { blankState, loadState, parseBackup, saveState, storageKey } from './storage'
 import { localDate, longDate, offsetDay } from './time'
+import { PlanetChecklist } from './planet-checklist'
+import { defaultPlanetDaily, setPlanetTask } from './petit-planet'
+import '@fontsource-variable/nunito'
 import './style.css'
 
 const navigation = [
@@ -207,7 +210,10 @@ function App() {
           onToday={() => selectDate(null)} onDate={selectDate} dates={days} />
         {date !== today && page === 'tong-quan' && <p>Đang xem lịch ngày đã chọn. Mục Bây giờ theo giờ thực.</p>}
       </div>}
-      {page === 'tong-quan' && <Dashboard date={date} events={events} state={state} tasks={tasks} onOpen={open} onToggle={toggle} openChecklist={() => go('checklist')} openExams={() => go('ky-thi')} />}
+      {page === 'tong-quan' && <Dashboard date={date} events={events} state={state} tasks={tasks} onOpen={open} onToggle={toggle} openChecklist={() => go('checklist')} openExams={() => go('ky-thi')}
+        planetChecklist={<PlanetChecklist state={state.planetDaily ?? defaultPlanetDaily}
+          onServer={server => commit(current => ({ ...current, planetDaily: { ...(current.planetDaily ?? defaultPlanetDaily), server } }))}
+          onCheck={(task, checked) => commit(current => ({ ...current, planetDaily: setPlanetTask(current.planetDaily ?? defaultPlanetDaily, task, checked, Date.now()) }))} />} />}
       {page === 'lich-trinh' && <Timeline date={date} events={events} state={state} onOpen={open} />}
       {page === 'checklist' && <ChecklistScreen items={tasks} state={state} onOpen={open} onToggle={toggle} onAdd={() => setDialog({})} onMove={move} />}
       {page === 'ky-thi' && <ExamsScreen onOpen={open} onDate={value => { selectDate(value); go('lich-trinh') }} />}
@@ -218,7 +224,7 @@ function App() {
           setToast({ text: 'Đã nhập bản sao lưu.' })
           return true
         }} onRestore={() => {
-          if (commit(current => ({ ...blankState(), theme: current.theme, selectedDate: current.selectedDate }), true)) setToast({ text: 'Đã khôi phục lịch gốc.' })
+          if (commit(current => ({ ...blankState(), theme: current.theme, selectedDate: current.selectedDate, planetDaily: current.planetDaily }), true)) setToast({ text: 'Đã khôi phục lịch gốc.' })
         }} />}
     </main>
     {dialog && (!dialog.id || detail) && <ItemDialog key={dialog.id ?? 'new'} item={detail} date={date} state={state} onClose={() => setDialog(null)}

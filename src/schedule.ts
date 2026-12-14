@@ -1,5 +1,6 @@
 import seed from '../data/exam_schedule.json' with { type: 'json' }
 import { at, DAY, hhmm, localDate, offsetDay } from './time.ts'
+import type { PlanetDaily } from './petit-planet.ts'
 
 export { seed }
 export const { start: firstDay, end: lastDay } = seed.meta.dateRange
@@ -34,6 +35,7 @@ export const statusLabels: Record<Status, string> = {
 export type UserState = {
   schemaVersion: 1; marks: Record<string, Mark>; edits: Record<string, Edit>;
   notes: Record<string, string>; customTasks: Task[]; theme: 'light' | 'dark'; selectedDate: string | null;
+  planetDaily?: PlanetDaily;
 }
 
 export const exams = [...seed.exams].sort((a, b) => at(a.date, a.start) - at(b.date, b.start))

@@ -1,5 +1,6 @@
 import { days, seed, seedById, subjects, type Edit, type Mark, type Task, type UserState } from './schedule.ts'
 import { validTime } from './time.ts'
+import { isPlanetServer, isPlanetTask, type PlanetDaily } from './petit-planet.ts'
 
 export const storageKey = 'study-command-center:v1'
 export const blankState = (): UserState => ({
@@ -9,6 +10,25 @@ const isObject = (value: unknown): value is Record<string, unknown> => value !==
 const dateOk = (value: unknown): value is string => typeof value === 'string' && days.includes(value)
 const titleOk = (value: unknown): value is string => typeof value === 'string' && value.trim().length > 0 && value.length <= 180
 const invalid = (reason: string): never => { throw new Error(reason) }
+
+function validatePlanetDaily(value: unknown): PlanetDaily {
+  if (!isObject(value) || !isPlanetServer(value.server) || !isObject(value.entries)) {
+    return invalid('Dữ liệu máy chủ Petit Planet không hợp lệ.')
+  }
+  const entries: PlanetDaily['entries'] = {}
+  for (const [server, entry] of Object.entries(value.entries)) {
+    if (!isPlanetServer(server) || !isObject(entry) || typeof entry.day !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(entry.day)
+      || !Array.isArray(entry.done) || !entry.done.every(isPlanetTask) || new Set(entry.done).size !== entry.done.length) {
+      return invalid('Tệp chứa tiến độ Petit Planet không hợp lệ.')
+    }
+    const timestamp = new Date(`${entry.day}T00:00:00Z`)
+    if (!Number.isFinite(timestamp.getTime()) || timestamp.toISOString().slice(0, 10) !== entry.day) {
+      return invalid('Ngày của checklist Petit Planet không hợp lệ.')
+    }
+    entries[server] = { day: entry.day, done: entry.done }
+  }
+  return { server: value.server, entries }
+}
 
 export function validateState(data: unknown): UserState {
   if (!isObject(data) || data.schemaVersion !== 1) return invalid('Tệp cần có phiên bản dữ liệu 1.')
@@ -53,6 +73,7 @@ export function validateState(data: unknown): UserState {
   })
   return {
     schemaVersion: 1, theme, selectedDate, customTasks: checkedTasks,
+    ...(data.planetDaily === undefined ? {} : { planetDaily: validatePlanetDaily(data.planetDaily) }),
     marks: Object.fromEntries(checkedMarks), edits: Object.fromEntries(checkedEdits), notes: Object.fromEntries(checkedNotes),
   }
 }

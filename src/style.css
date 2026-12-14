@@ -53,7 +53,7 @@ button, select, textarea, input { color: inherit; }
 a { color: inherit; text-underline-offset: .2em; }
 svg { flex: none; vertical-align: middle; stroke-width: 1.75; }
 h1, h2, h3, p { margin: 0; }
-h1, .active-title, .idle-title { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.035em; }
+h1, .brand, .mobile-brand, .active-title, .idle-title { font-family: "Nunito Variable", system-ui, sans-serif; font-weight: 850; letter-spacing: -.035em; }
 h2 { font-size: 1.125rem; line-height: 1.35; letter-spacing: -.02em; }
 h3 { font-size: .9375rem; }
 p { overflow-wrap: anywhere; }
@@ -406,4 +406,70 @@ dialog p { margin-block: 9px; }
   .agenda-next { grid-template-columns: 58px minmax(0, 1fr) 44px; gap: 4px; }
   .agenda-milestone { min-height: 44px; padding-block: 3px; }
 
+}
+
+/* The illustrated game checklist sits alongside the study checklist. */
+.planet-daily {
+  --planet-bg: #f4ecd8;
+  --planet-hover: #efe3c7;
+  --planet-divider: #d6c9ac;
+  --planet-text: #283840;
+  --planet-muted: #4f5651;
+  --planet-accent: #285571;
+  margin-top: 14px;
+  border: 1px solid var(--planet-divider);
+  border-radius: 14px;
+  color: var(--planet-text);
+  background: var(--planet-bg);
+}
+:root[data-theme='dark'] .planet-daily {
+  --planet-bg: #292e34;
+  --planet-hover: #333b44;
+  --planet-divider: #515b65;
+  --planet-text: #f1ecdf;
+  --planet-muted: #c6c8bd;
+  --planet-accent: #b9d9e6;
+}
+.planet-daily :focus-visible { outline-color: var(--planet-accent); }
+.planet-summary {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px 4px 4px;
+  min-height: 59px;
+  cursor: pointer;
+  list-style: none;
+  border-radius: 13px;
+  transition: background-color var(--transition);
+}
+.planet-summary::-webkit-details-marker { display: none; }
+.planet-summary:hover { background: var(--planet-hover); }
+.planet-summary img { width: 55px; height: 55px; object-fit: contain; }
+.planet-title { display: grid; align-content: center; line-height: 1.15; min-width: 0; }
+.planet-title strong { font: 900 1.17rem/1.08 "Nunito Variable", system-ui, sans-serif; letter-spacing: -.025em; }
+.planet-title > span { color: var(--planet-muted); font-size: .72rem; margin-top: 4px; }
+.planet-summary-end { display: flex; gap: 3px; align-items: center; color: var(--planet-accent); font-size: .8rem; font-weight: 750; }
+.planet-summary-end svg { transition: transform var(--transition); }
+.planet-daily[open] .planet-summary-end svg { transform: rotate(180deg); }
+.planet-content { padding: 3px 12px 11px; }
+.planet-day { border-top: 1px solid var(--planet-divider); padding-top: 7px; }
+.planet-day label { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 8px; font-size: .8rem; font-weight: 650; }
+.planet-day select { appearance: none; font-size: .9375rem; min-height: 44px; max-width: 100%; padding: 4px 27px 4px 10px; border-radius: 6px; border: 1px solid var(--planet-divider); color: inherit; background: var(--paper); }
+.planet-day p { color: var(--planet-muted); font-size: .75rem; margin-top: 6px; }
+.planet-tasks { min-width: 0; margin: 13px 0 0; border: 0; padding: 0; }
+.planet-tasks legend { padding: 0; font-weight: 750; font-size: .875rem; }
+.planet-tasks .progress { margin-top: 5px; height: 3px; background: var(--planet-divider); }
+.planet-tasks .progress > span { background: var(--planet-accent); }
+.planet-task { display: flex; align-items: flex-start; gap: 8px; padding: 7px 0; min-height: 44px; cursor: pointer; border-bottom: 1px solid var(--planet-divider); }
+.planet-task input { flex: none; margin-top: 3px; accent-color: var(--planet-accent); }
+.planet-task strong, .planet-task small { display: block; overflow-wrap: anywhere; }
+.planet-task strong { font-size: .8125rem; font-weight: 650; }
+.planet-task small { color: var(--planet-muted); font-size: .75rem; line-height: 1.35; margin-top: 1px; }
+.planet-sources { display: flex; flex-wrap: wrap; gap: 0 12px; color: var(--planet-accent); font-size: .75rem; }
+.planet-sources a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 760px) {
+  .planet-daily { margin-top: 3px; margin-bottom: 7px; }
+  .planet-summary { min-height: 48px; padding-block: 2px; }
+  .planet-summary img { width: 41px; height: 41px; }
 }

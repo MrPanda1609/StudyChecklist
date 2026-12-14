@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Activity, CalendarDays, Database, GraduationCap, LayoutGrid, ListChecks, Settings2, X } from 'lucide-react'
+import { Activity, CalendarDays, Database, GraduationCap, LayoutGrid, ListChecks, Orbit, Settings2, X } from 'lucide-react'
 import { createRoot } from 'react-dom/client'
 import { Dashboard, DateControls, LiveClock, Timeline } from './dashboard'
 import { useToday } from './live'
@@ -18,6 +18,7 @@ const navigation = [
   { id: 'checklist', title: 'Checklist', short: 'Checklist', icon: ListChecks },
   { id: 'ky-thi', title: 'Kỳ thi', short: 'Kỳ thi', icon: GraduationCap },
   { id: 'thoi-quen', title: 'Thói quen', short: 'Thói quen', icon: Activity },
+  { id: 'petit-planet', title: 'Petit Planet', short: 'Petit Planet', icon: Orbit },
   { id: 'cai-dat', title: 'Cài đặt & dữ liệu', short: 'Cài đặt', icon: Settings2 },
 ] as const
 type Page = typeof navigation[number]['id']
@@ -194,26 +195,26 @@ function App() {
         <span className="brand-mark"><GraduationCap size={23} aria-hidden="true" /></span><span>Study Command<br />Center</span>
       </a>
       <nav aria-label="Điều hướng chính">{navigation.map(({ id, title, short, icon: Icon }) =>
-        <a key={id} href={`#${id}`} aria-current={page === id ? 'page' : undefined} aria-label={title}>
+        <a key={id} href={`#${id}`} className={id === 'petit-planet' ? 'nav-planet' : undefined} aria-current={page === id ? 'page' : undefined} aria-label={title}>
           <Icon size={19} aria-hidden="true" /><span className="nav-full">{title}</span><span className="nav-short">{short}</span>
         </a>)}</nav>
       <div className="local-caption"><Database size={17} aria-hidden="true" /><span>Dữ liệu trên thiết bị này</span></div>
     </aside>
     <main id="main-content" className="main" tabIndex={-1}>
-      <header className="page-header">
+      {page !== 'petit-planet' && <header className="page-header">
         <div className="page-ident"><div className="mobile-brand"><GraduationCap size={17} aria-hidden="true" /> {seed.meta.title}</div><h1>{heading}</h1><p>{longDate(date)}</p></div>
         <div className="header-end"><LiveClock /><a className="icon-button settings-button" href="#cai-dat" aria-label="Mở cài đặt và dữ liệu"><Settings2 size={20} /></a></div>
-      </header>
+      </header>}
       {storageProblem && <p className="notice error" role="alert">Không đọc được dữ liệu đã lưu. Mở Cài đặt &amp; dữ liệu để nhập bản sao lưu hoặc khôi phục lịch gốc.</p>}
-      {page !== 'ky-thi' && page !== 'cai-dat' && <div className="date-bar">
+      {page !== 'ky-thi' && page !== 'cai-dat' && page !== 'petit-planet' && <div className="date-bar">
         <DateControls date={date} today={today} prev={() => selectDate(offsetDay(date, -1))} next={() => selectDate(offsetDay(date, 1))}
           onToday={() => selectDate(null)} onDate={selectDate} dates={days} />
         {date !== today && page === 'tong-quan' && <p>Đang xem lịch ngày đã chọn. Mục Bây giờ theo giờ thực.</p>}
       </div>}
-      {page === 'tong-quan' && <Dashboard date={date} events={events} state={state} tasks={tasks} onOpen={open} onToggle={toggle} openChecklist={() => go('checklist')} openExams={() => go('ky-thi')}
-        planetChecklist={<PlanetChecklist state={state.planetDaily ?? defaultPlanetDaily}
-          onServer={server => commit(current => ({ ...current, planetDaily: { ...(current.planetDaily ?? defaultPlanetDaily), server } }))}
-          onCheck={(task, checked) => commit(current => ({ ...current, planetDaily: setPlanetTask(current.planetDaily ?? defaultPlanetDaily, task, checked, Date.now()) }))} />} />}
+      {page === 'tong-quan' && <Dashboard date={date} events={events} state={state} tasks={tasks} onOpen={open} onToggle={toggle} openChecklist={() => go('checklist')} openExams={() => go('ky-thi')} />}
+      {page === 'petit-planet' && <PlanetChecklist state={state.planetDaily ?? defaultPlanetDaily}
+        onServer={server => commit(current => ({ ...current, planetDaily: { ...(current.planetDaily ?? defaultPlanetDaily), server } }))}
+        onCheck={(task, checked) => commit(current => ({ ...current, planetDaily: setPlanetTask(current.planetDaily ?? defaultPlanetDaily, task, checked, Date.now()) }))} />}
       {page === 'lich-trinh' && <Timeline date={date} events={events} state={state} onOpen={open} />}
       {page === 'checklist' && <ChecklistScreen items={tasks} state={state} onOpen={open} onToggle={toggle} onAdd={() => setDialog({})} onMove={move} />}
       {page === 'ky-thi' && <ExamsScreen onOpen={open} onDate={value => { selectDate(value); go('lich-trinh') }} />}

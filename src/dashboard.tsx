@@ -1,4 +1,4 @@
-import { Fragment, useRef, useState, type ReactNode } from 'react'
+import { Fragment, useRef, useState } from 'react'
 import { ArrowRight, CalendarDays, Check, ChevronDown, ChevronRight, Clock3, LocateFixed, TriangleAlert } from 'lucide-react'
 import { completion, dayEvents, deadlines, exams, liveEvents, overlaps, statusFor, statusLabels, type Event, type ScheduleItem, type UserState } from './schedule'
 import { useMinute, useNow, useToday } from './live'
@@ -149,9 +149,9 @@ export function Timeline({ date, events, state, onOpen, overview = false }: {
   </section>
 }
 
-export function Dashboard({ date, events, state, tasks, onOpen, onToggle, openChecklist, openExams, planetChecklist }: {
+export function Dashboard({ date, events, state, tasks, onOpen, onToggle, openChecklist, openExams }: {
   date: string; events: Event[]; state: UserState; tasks: ScheduleItem[];
-  onOpen: (id: string) => void; onToggle: (id: string) => void; openChecklist: () => void; openExams: () => void; planetChecklist: ReactNode
+  onOpen: (id: string) => void; onToggle: (id: string) => void; openChecklist: () => void; openExams: () => void
 }) {
   const today = useToday()
   const { done, total } = completion(tasks, state.marks)
@@ -171,7 +171,6 @@ export function Dashboard({ date, events, state, tasks, onOpen, onToggle, openCh
           <button className="text-action all-checklist" onClick={openChecklist}>Mở checklist <ArrowRight size={16} aria-hidden="true" /></button>
         </div>
       </section>
-      {planetChecklist}
     </div>
     <Timeline key={date} date={date} events={events} state={state} onOpen={onOpen} overview />
   </div>
